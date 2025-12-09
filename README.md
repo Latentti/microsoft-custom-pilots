@@ -18,7 +18,7 @@
 
 ### Mitä tämä tarkoittaa käytännössä?
 
-**Copilot-agentit ovat "tyhmempiä"** verrattuna Gems/GPT-versioihin:
+**Copilot-agentit ovat "vajaampia"** verrattuna Gems/GPT-versioihin:
 
 - **~55-66% vähemmän ohjeistusta** - Viitekehykset ja metodologiat on tiivistetty
 - **Vähemmän kontekstia** - Agentti ei tunne kaikkia viitekehyksiä yhtä syvällisesti
